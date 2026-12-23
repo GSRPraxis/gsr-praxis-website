@@ -315,7 +315,9 @@ a { color: inherit; }
 .jcb-more { margin: 22px 0 0; text-align: center; }
 .learning-section { background: var(--ivory); }
 .program-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
-.program-card { padding: 20px; border: 1px solid #ece5d9; border-radius: 12px; background: #fff; }
+.program-card { position: relative; padding: 20px; border: 1px solid #ece5d9; border-radius: 12px; background: #fff; overflow: hidden; }
+.program-card > :not(.program-watermark) { position: relative; z-index: 1; }
+.program-card .program-watermark { z-index: 0; pointer-events: none; }
 .program-label { display: inline-block; margin-bottom: 11px; color: var(--orange); font-size: 9px; font-weight: 700; letter-spacing: 1.3px; }
 .program-card h3 { margin: 0 0 7px; color: var(--navy); font: 600 17px/1.25 var(--heading); }
 .program-card p { min-height: 42px; margin: 0 0 14px; color: var(--muted); font-size: 12px; }
