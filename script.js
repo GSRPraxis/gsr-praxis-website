@@ -1,0 +1,74 @@
+const menuButton = document.querySelector('.menu-toggle');
+const navigation = document.querySelector('.primary-nav');
+
+if (menuButton && navigation) {
+  menuButton.addEventListener('click', () => {
+    const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
+    menuButton.setAttribute('aria-expanded', String(!isOpen));
+    navigation.classList.toggle('open', !isOpen);
+  });
+
+  navigation.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', () => {
+      menuButton.setAttribute('aria-expanded', 'false');
+      navigation.classList.remove('open');
+    });
+  });
+}
+
+const year = document.querySelector('#year');
+if (year) year.textContent = new Date().getFullYear();
+
+if (document.body.classList.contains('landing-page')) {
+  const profilePanelGroup = document.querySelector('#about .profile-diag-panels');
+  if (profilePanelGroup) {
+    const profilePanels = [...profilePanelGroup.querySelectorAll('.profile-diag-panel')];
+    let pinnedPanel = null;
+    profilePanelGroup.classList.add('js-active');
+
+    const showProfilePanel = (panel) => {
+      profilePanels.forEach((item) => item.classList.toggle('js-hover', item === panel));
+    };
+
+    profilePanels.forEach((panel) => {
+      panel.addEventListener('pointerenter', (event) => {
+        if (event.pointerType !== 'touch' && !pinnedPanel) showProfilePanel(panel);
+      });
+      panel.addEventListener('focus', () => showProfilePanel(panel));
+      panel.addEventListener('click', () => {
+        pinnedPanel = pinnedPanel === panel ? null : panel;
+        profilePanels.forEach((item) => item.setAttribute('aria-pressed', String(item === pinnedPanel)));
+        showProfilePanel(pinnedPanel);
+      });
+      panel.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          panel.click();
+        }
+      });
+    });
+
+    profilePanelGroup.addEventListener('pointerleave', () => showProfilePanel(pinnedPanel));
+    profilePanelGroup.addEventListener('focusout', (event) => {
+      if (!profilePanelGroup.contains(event.relatedTarget)) showProfilePanel(pinnedPanel);
+    });
+  }
+
+  const revealItems = document.querySelectorAll('[data-reveal]');
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if ('IntersectionObserver' in window && !reducedMotion) {
+    document.documentElement.classList.add('motion-ready');
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('revealed');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.14, rootMargin: '0px 0px -28px 0px' });
+
+    revealItems.forEach((item) => revealObserver.observe(item));
+  }
+
+}
