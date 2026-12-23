@@ -119,7 +119,7 @@ a { color: inherit; }
 #about .profile-dp-sub { max-width: 0; overflow: hidden; color: #fffdf0b3; font: 300 10.5px/1.3 var(--text); white-space: nowrap; opacity: 0; transition: max-width .4s ease, opacity .3s ease; }
 #about .profile-diag-panel:hover .profile-dp-sub { max-width: 200px; opacity: 1; }
 #about .profile-hero-overlay { position: absolute; z-index: 5; inset: 0; pointer-events: none; }
-#about .profile-hero-text { position: absolute; z-index: 7; top: 10%; bottom: 100px; left: 5%; width: min(460px, 43%); display: flex; flex-direction: column; justify-content: center; pointer-events: auto; }
+#about .profile-hero-text { position: absolute; z-index: 7; top: 10%; bottom: 145px; left: 5%; width: min(460px, 43%); display: flex; flex-direction: column; justify-content: center; pointer-events: auto; }
 #about .profile-eyebrow { margin: 0 0 12px; color: #FFF6DE; font: 600 10.5px/1.55 var(--text); letter-spacing: .18em; text-transform: uppercase; text-shadow: 0 2px 14px #5a280066; }
 #about .profile-hero-text h2 { margin: 0 0 12px; color: #FFFDF6; font: 600 clamp(24px,3.4vw,40px)/1.2 var(--heading); letter-spacing: -.04em; text-shadow: 0 3px 24px #50230073; }
 #about .profile-hero-text h2 em { color: #FFE066; font-weight: 300; }
@@ -130,7 +130,7 @@ a { color: inherit; }
 #about .profile-btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 28px #f4820a61; }
 #about .profile-btn-secondary { border: 1.5px solid #fffdf080; color: #FFFDF6; background: #ffffff1f; backdrop-filter: blur(6px); }
 #about .profile-btn-secondary:hover { background: #ffffff38; }
-#about .profile-hero-portrait { position: absolute; z-index: 4; right: 2%; bottom: 0; width: min(34vw,420px); pointer-events: none; }
+#about .profile-hero-portrait { position: absolute; z-index: 4; right: 2%; bottom: 92px; width: min(34vw,420px); pointer-events: none; }
 #about .profile-hero-portrait img { display: block; width: 100%; height: auto; }
 #about .profile-scroll-cue { position: absolute; z-index: 6; bottom: 22px; left: 50%; display: flex; flex-direction: column; align-items: center; gap: 6px; color: #FFF6DE; font: 400 10px/1.2 var(--text); letter-spacing: .14em; text-transform: uppercase; text-shadow: 0 2px 10px #50230059; transform: translateX(-50%); animation: profile-float 2.6s ease-in-out infinite; pointer-events: none; }
 #about .profile-scroll-cue i { width: 16px; height: 16px; border-right: 1.5px solid #FFF6DE; border-bottom: 1.5px solid #FFF6DE; transform: rotate(45deg); }
@@ -182,7 +182,9 @@ a { color: inherit; }
 #about .profile-diag-panels { gap: 10px; padding: 0 3%; }
 #about .profile-diag-panel { margin-right: 0; border-radius: 14px 14px 0 0; }
 #about .profile-diag-panel:before { inset: 0; width: 100%; transform: skewX(-5deg); }
-#about .profile-dp-content { padding-bottom: 82px; }
+#about .profile-dp-content { padding-bottom: 24px; }
+#about .profile-scroll-cue { bottom: 88px; color: #49320d; text-shadow: 0 1px 3px #fff8e2; }
+#about .profile-scroll-cue i { border-color: #49320d; }
 #about .profile-dp-content { color: #382604; text-shadow: 0 1px 0 #fff8dd80; }
 #about .profile-dp-icon { border-color: #573b1740; background: #fff9e866; }
 #about .profile-dp-icon svg { stroke: #382604; }
@@ -199,12 +201,13 @@ a { color: inherit; }
 .footer-legal nav a:hover { color: var(--orange); }
 
 @media (max-width: 1024px) {
-  #about .profile-hero-text { left: 5%; right: auto; top: 12%; bottom: 90px; width: 55%; }
-  #about .profile-hero-portrait { right: 0; width: 38vw; opacity: .82; }
+  #about .profile-hero-text { left: 5%; right: auto; top: 12%; bottom: 145px; width: 55%; }
+  #about .profile-hero-portrait { right: 0; bottom: 92px; width: 38vw; opacity: .82; }
   #about .profile-stats-grid { gap: 20px; }
   #about .profile-audience-grid { grid-template-columns: repeat(2,1fr); }
 }
 @media (max-width: 768px) {
+  #about .profile-scroll-cue { display: none; }
   #about .profile-hero-text { padding: 22px 20px; border: 1px solid #ecd59d; border-radius: 16px; background: #fffaf0; box-shadow: 0 8px 24px #a9571018; backdrop-filter: none; }
   #about .profile-hero { height: auto; min-height: 0; max-height: none; flex-direction: column; overflow: visible; }
   #about .profile-diag-panels { position: relative; inset: auto; order: 2; flex-direction: row; gap: 10px; padding: 10px 6% 14px; overflow-x: auto; overflow-y: hidden; overscroll-behavior-inline: contain; scroll-snap-type: x mandatory; scrollbar-width: thin; scrollbar-color: var(--gold) var(--yellow-pale); }
