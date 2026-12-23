@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="64" viewBox="0 0 300 64" role="img" aria-labelledby="title">
+  <title id="title">Idea to action</title>
+  <text x="4" y="42" fill="#ffd66e" font-family="Poppins, Arial, sans-serif" font-size="25" font-weight="600" letter-spacing="1">IDEA</text>
+  <path d="M91 32h46m-10-10 10 10-10 10" fill="none" stroke="#ffd66e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="151" y="42" fill="#ffd66e" font-family="Poppins, Arial, sans-serif" font-size="25" font-weight="600" letter-spacing="1">ACTION</text>
+</svg>
