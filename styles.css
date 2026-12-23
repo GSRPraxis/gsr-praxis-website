@@ -513,7 +513,7 @@ a.contact-detail-card:hover { transform: translateY(-3px); box-shadow: 0 16px 32
 /* Desktop navigation condenses to the existing three-line menu after leaving the hero. */
 @media (min-width: 801px) {
   .site-header.compact-menu .primary-nav { display: none; }
-  .site-header.compact-menu .menu-toggle { width: 46px; height: 46px; padding: 10px; border: 1px solid #e6d29c; border-radius: 50%; display: flex; flex-direction: column; justify-content: center; gap: 5px; background: #fffaf0; cursor: pointer; }
+  .site-header.compact-menu .menu-toggle { width: 46px; height: 46px; margin-left: auto; padding: 10px; border: 1px solid #e6d29c; border-radius: 50%; display: flex; flex-direction: column; justify-content: center; gap: 5px; background: #fffaf0; cursor: pointer; }
   .site-header.compact-menu .menu-toggle span:not(.sr-only) { width: 24px; height: 2px; border-radius: 2px; display: block; background: var(--navy-deep); }
   .site-header.compact-menu .primary-nav.open { position: absolute; top: 100%; right: max(32px, calc((100vw - var(--wrap)) / 2)); left: auto; min-width: 230px; margin: 0; padding: 10px 20px 15px; display: flex; align-items: stretch; flex-direction: column; gap: 0; border: 1px solid #f0e2c1; border-radius: 0 0 14px 14px; background: #fffdf8; box-shadow: 0 16px 28px #55330d24; }
   .site-header.compact-menu .primary-nav.open .nav-link { padding: 12px 2px; }
