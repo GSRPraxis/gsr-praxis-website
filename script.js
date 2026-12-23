@@ -1,10 +1,27 @@
 const menuButton = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('.primary-nav');
+const siteHeader = document.querySelector('.site-header');
+
+if (siteHeader && document.body.classList.contains('landing-page')) {
+  const desktopQuery = window.matchMedia('(min-width: 801px)');
+  const updateHeaderMenu = () => {
+    const condensed = desktopQuery.matches && window.scrollY > 120;
+    siteHeader.classList.toggle('compact-menu', condensed);
+    if (!condensed && menuButton && navigation) {
+      menuButton.setAttribute('aria-expanded', 'false');
+      navigation.classList.remove('open');
+    }
+  };
+  window.addEventListener('scroll', updateHeaderMenu, { passive: true });
+  desktopQuery.addEventListener('change', updateHeaderMenu);
+  updateHeaderMenu();
+}
 
 if (menuButton && navigation) {
   menuButton.addEventListener('click', () => {
     const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
     menuButton.setAttribute('aria-expanded', String(!isOpen));
+    menuButton.querySelector('.sr-only').textContent = isOpen ? 'Open navigation' : 'Close navigation';
     navigation.classList.toggle('open', !isOpen);
   });
 
