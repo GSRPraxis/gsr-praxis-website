@@ -179,6 +179,10 @@ a { color: inherit; }
 #about .profile-audience-card:hover .audience-cta b { transform: translateX(3px); }
 #about .audience-cta b { display: inline-block; transition: transform .2s ease; }
 #about .profile-diag-panel { color: #382604; }
+#about .profile-diag-panels { gap: 10px; padding: 0 3%; }
+#about .profile-diag-panel { margin-right: 0; border-radius: 14px 14px 0 0; }
+#about .profile-diag-panel:before { inset: 0; width: 100%; transform: skewX(-5deg); }
+#about .profile-dp-content { padding-bottom: 82px; }
 #about .profile-dp-content { color: #382604; text-shadow: 0 1px 0 #fff8dd80; }
 #about .profile-dp-icon { border-color: #573b1740; background: #fff9e866; }
 #about .profile-dp-icon svg { stroke: #382604; }
