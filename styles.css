@@ -520,8 +520,6 @@ a.contact-detail-card:hover { transform: translateY(-3px); box-shadow: 0 16px 32
 }
 
 /* Keep the Individual Capability section focused on its profile content. */
-#about .profile-diag-panels, #about .profile-panels-hint { display: none !important; }
-
 .perspectives-section { padding: clamp(50px, 7vw, 86px) 0; border-top: 1px solid #e4ebdb; background: linear-gradient(145deg, #f7f8ef, #fff9eb); }
 .perspectives-inner { max-width: 850px; }
 .perspectives-inner .eyebrow { margin-bottom: 12px; color: #bd650c; }
