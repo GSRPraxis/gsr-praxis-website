@@ -172,7 +172,7 @@ a { color: inherit; }
 #about .audience-job .profile-audience-icon { background: #e87821; box-shadow: 0 8px 18px #e8782140; }
 #about .audience-early .profile-audience-icon { background: #5e9b55; box-shadow: 0 8px 18px #5e9b5540; }
 #about .audience-transition .profile-audience-icon { background: #d6a600; box-shadow: 0 8px 18px #d6a60040; }
-#about .audience-founder .profile-audience-icon { background: #c95e25; box-shadow: 0 8px 18px #c95e2540; }
+#about .audience-founder .profile-audience-icon { background: #7b3fb4; box-shadow: 0 8px 18px #7b3fb440; }
 #about .profile-audience-title { display: block; }
 #about .profile-audience-desc { display: block; }
 #about .audience-cta { display: inline-flex; align-items: center; gap: 7px; margin-top: auto; padding-top: 15px; color: #9b5700; font: 600 11px/1.2 var(--heading); }
@@ -222,8 +222,8 @@ a { color: inherit; }
   #about .profile-dp-icon svg { width: 15px; height: 15px; }
   #about .profile-dp-title { font-size: 12px; }
   #about .profile-dp-sub { display: block; max-width: 145px; white-space: normal; opacity: .82; }
-  #about .profile-panels-hint { order: 3; width: 100%; padding: 0 6% 18px; display: flex; justify-content: space-between; color: #715018; font: 600 11px/1.3 var(--text); letter-spacing: .02em; }
-  #about .profile-panels-hint-arrow { color: #9b5700; }
+  #about .profile-panels-hint { order: 3; width: 100%; padding: 0 6% 18px; display: flex; justify-content: space-between; color: #715018; font: 500 11px/1.4 var(--text); letter-spacing: 0; }
+  #about .profile-panels-hint-arrow { color: #9b5700; font: inherit; }
   #about .profile-hero-overlay { position: relative; inset: auto; order: 1; padding: 36px 6% 28px; display: flex; flex-direction: column; align-items: center; text-align: center; pointer-events: auto; }
   #about .profile-hero-text { position: relative; inset: auto; width: 100%; max-width: none; margin-bottom: 20px; display: block; transform: none; }
   #about .profile-eyebrow { color: var(--saff-deep); font-size: 10px; text-shadow: none; }
@@ -531,6 +531,7 @@ a.contact-detail-card:hover { transform: translateY(-3px); box-shadow: 0 16px 32
 @media (min-width: 801px) {
   /* Keep the profile card above the pathway row so its CTA never sits behind tiles. */
   #about .profile-hero-text { top: clamp(24px, 7%, 60px); transform: none; }
+  #about .profile-scroll-cue { font: 500 10.5px/1.3 var(--text); letter-spacing: .06em; }
   #about .profile-diag-panels { inset: auto 3% 22px; z-index: 6; height: 94px; gap: 10px; padding: 0; }
   #about .profile-diag-panel { flex: 1 1 0; min-width: 0; height: 94px; align-items: center; justify-content: center; overflow: hidden; border: 1px solid #fff0c5; border-radius: 13px; box-shadow: 0 8px 20px #6d390f25; transition: flex-grow .35s ease, transform .25s ease, box-shadow .25s ease; }
   #about .profile-diag-panel:before { inset: 0; width: 100%; height: 100%; transform: none; }
@@ -542,6 +543,9 @@ a.contact-detail-card:hover { transform: translateY(-3px); box-shadow: 0 16px 32
   #about .profile-dp-title { font-size: 12px; white-space: normal; }
   #about .profile-dp-sub { display: none; }
   #about .profile-scroll-cue { display: none; }
+}
+@media (min-width: 1025px) {
+  #about .profile-hero-btns { display: none; }
 }
 @media (min-width: 801px) and (max-width: 1100px) {
   #about .profile-diag-panels, #about .profile-diag-panel { height: 104px; }
