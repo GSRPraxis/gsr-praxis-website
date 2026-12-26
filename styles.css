@@ -564,9 +564,14 @@ a.contact-detail-card:hover { transform: translateY(-3px); box-shadow: 0 16px 32
 
 .experience-section { padding: clamp(48px, 7vw, 84px) 0; background: #fffaf1; border-top: 1px solid var(--line); }
 .experience-section .section-intro { margin-bottom: 28px; }
-.experience-group + .experience-group { margin-top: 28px; }
-.experience-group h3 { margin: 0 0 12px; color: var(--navy-deep); font: 600 17px/1.3 var(--heading); }
-.experience-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; padding: 0; margin: 0; list-style: none; }
+.experience-group { --group-accent: #a85c08; }
+.experience-previous { --group-accent: #b55717; }
+.experience-current { --group-accent: #287447; }
+.experience-group + .experience-group { margin-top: 36px; }
+.experience-group h3 { display: flex; align-items: center; gap: 9px; margin: 0 0 14px; color: var(--navy-deep); font: 600 13px/1.3 var(--heading); }
+.experience-group h3::after { content: ""; height: 1px; flex: 1; background: var(--line); }
+.experience-index { display: inline-grid; place-items: center; width: 25px; height: 25px; border: 1px solid currentColor; border-radius: 50%; color: var(--group-accent); font: 600 10px/1 var(--heading); }
+.experience-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; padding: 0; margin: 0; list-style: none; }
 .experience-grid li { min-width: 0; min-height: 116px; padding: 14px 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; text-align: center; background: #fff; border: 1px solid var(--line); border-radius: 12px; }
 .experience-grid img { display: block; width: min(100%, 150px); height: 56px; object-fit: contain; }
 .experience-grid span { color: var(--body); font: 500 11px/1.35 var(--heading); }
