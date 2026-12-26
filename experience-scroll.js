@@ -11,7 +11,7 @@
     const distance = Math.max(0, track.offsetWidth - carousel.clientWidth);
     const animate = distance > 1 && !motion.matches;
     carousel.style.setProperty('--drift-distance', `-${distance}px`);
-    carousel.style.setProperty('--drift-duration', `${Math.max(16, distance / 18)}s`);
+    carousel.style.setProperty('--drift-duration', `${Math.max(8, distance / 42)}s`);
     carousel.classList.toggle('is-animated', animate);
     carousel.classList.toggle('is-paused', paused);
     toggle.hidden = !animate;
