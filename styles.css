@@ -597,3 +597,51 @@ a.contact-detail-card:hover { transform: translateY(-3px); box-shadow: 0 16px 32
   .experience-carousel.is-animated { overflow-x: auto; }
   .experience-carousel.is-animated .experience-grid { animation: none; }
 }
+
+/* The portrait remains blended into the section until the card is opened. */
+#about .profile-flip-card {
+  pointer-events: auto;
+  display: block;
+  aspect-ratio: 384 / 406;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  perspective: 1100px;
+}
+.profile-flip-inner, .profile-flip-front, .profile-flip-back { display: block; width: 100%; height: 100%; }
+.profile-flip-inner { position: relative; transform-style: preserve-3d; transition: transform .6s ease; }
+.profile-flip-front, .profile-flip-back { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.profile-flip-hint { position: absolute; bottom: 8%; left: 50%; transform: translateX(-50%); white-space: nowrap; padding: 5px 11px; border-radius: 20px; background: #fff8e8; color: #684000; font: 500 11px/1.3 var(--heading); }
+.profile-flip-back {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  padding: clamp(16px, 2.4vw, 30px);
+  border: 1px solid #ead49e;
+  border-radius: 18px;
+  background: #fff7e6;
+  box-shadow: 0 12px 32px #75410026;
+  color: #49320e;
+  text-align: left;
+  transform: rotateY(180deg);
+}
+.profile-flip-kicker { color: #985008; font: 600 11px/1.2 var(--heading); letter-spacing: .1em; text-transform: uppercase; }
+.profile-flip-name { font: 600 clamp(17px, 2vw, 26px)/1.25 var(--heading); }
+.profile-flip-description { font: 400 clamp(12px, 1.15vw, 16px)/1.55 var(--text); }
+.profile-flip-card.is-flipped .profile-flip-inner { transform: rotateY(180deg); }
+.profile-flip-card:focus-visible { outline: 2px solid #985008; outline-offset: 4px; border-radius: 18px; }
+@media (hover: hover) and (pointer: fine) {
+  .profile-flip-card:hover .profile-flip-inner { transform: rotateY(180deg); }
+}
+@media (max-width: 800px) {
+  #about .profile-flip-card { width: min(75%, 300px); max-width: 300px; }
+  .profile-flip-back { gap: 7px; padding: 12px; }
+  .profile-flip-name { font-size: 17px; }
+  .profile-flip-description { font-size: 12px; line-height: 1.45; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .profile-flip-inner { transition: none; }
+}

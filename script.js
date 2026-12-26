@@ -1,4 +1,17 @@
 const menuButton = document.querySelector('.menu-toggle');
+const profileFlipCard = document.querySelector('.profile-flip-card');
+if (profileFlipCard) {
+  profileFlipCard.addEventListener('click', () => {
+    const flipped = profileFlipCard.classList.toggle('is-flipped');
+    profileFlipCard.setAttribute('aria-pressed', String(flipped));
+  });
+  profileFlipCard.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') {
+      profileFlipCard.classList.remove('is-flipped');
+      profileFlipCard.setAttribute('aria-pressed', 'false');
+    }
+  });
+}
 const navigation = document.querySelector('.primary-nav');
 const siteHeader = document.querySelector('.site-header');
 
