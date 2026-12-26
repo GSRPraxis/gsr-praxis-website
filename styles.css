@@ -572,9 +572,15 @@ a.contact-detail-card:hover { transform: translateY(-3px); box-shadow: 0 16px 32
 .experience-group h3::after { content: ""; height: 1px; flex: 1; background: var(--line); }
 .experience-index { display: inline-grid; place-items: center; width: 25px; height: 25px; border: 1px solid currentColor; border-radius: 50%; color: var(--group-accent); font: 600 10px/1 var(--heading); }
 .experience-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; padding: 0; margin: 0; list-style: none; }
-.experience-grid li { min-width: 0; min-height: 116px; padding: 14px 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; text-align: center; background: #fff; border: 1px solid var(--line); border-radius: 12px; }
-.experience-grid img { display: block; width: min(100%, 150px); height: 56px; object-fit: contain; }
+.experience-grid li { min-width: 0; min-height: 82px; padding: 9px 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; text-align: center; background: #fff; border: 1px solid var(--line); border-radius: 12px; }
+.experience-grid img { display: block; width: min(100%, 108px); height: 38px; object-fit: contain; }
+.experience-cae img { width: min(100%, 78px); height: 30px; }
 .experience-grid span { color: var(--body); font: 500 11px/1.35 var(--heading); }
-.experience-grid .experience-name-only span { color: var(--navy-deep); font: 600 15px/1.3 var(--heading); }
+.experience-grid .experience-name-only span { color: var(--navy-deep); font: 600 13px/1.3 var(--heading); }
 @media (max-width: 900px) { .experience-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-@media (max-width: 560px) { .experience-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; } .experience-grid li { min-height: 105px; } }
+@media (max-width: 560px) { .experience-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; } }
+.experience-carousel { overflow-x: auto; scrollbar-width: thin; padding-bottom: 5px; }
+.experience-carousel .experience-grid { display: flex; width: max-content; gap: 12px; }
+.experience-carousel .experience-grid li { flex: 0 0 170px; width: 170px; }
+.experience-scroll-toggle { display: block; margin: -5px 0 9px auto; padding: 4px 8px; border: 1px solid var(--line); border-radius: 20px; background: #fff; color: var(--body); font: 500 11px/1.3 var(--heading); cursor: pointer; }
+.experience-scroll-toggle[hidden] { display: none; }

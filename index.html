@@ -11,6 +11,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
     <script src="script.js" defer></script>
+    <script src="experience-scroll.js" defer></script>
   </head>
   <body class="landing-page">
     <a class="skip-link" href="#main">Skip to content</a>
@@ -152,8 +153,19 @@
             <p class="eyebrow">Experience and engagements</p>
             <h2 id="experience-title">Experience across organisations.</h2>
           </div>
+          <div class="experience-group experience-previous">
+            <h3><span class="experience-index" aria-hidden="true">01</span>Previous companies</h3>
+            <ul class="experience-grid">
+              <li><img src="assets/experience/huawei.png" alt="" loading="lazy"/><span>Huawei Technologies</span></li>
+              <li class="experience-cae"><img src="assets/experience/cae.svg" alt="" loading="lazy"/><span>CAE</span></li>
+              <li><img src="assets/experience/oracle.svg" alt="" loading="lazy"/><span>Oracle India</span></li>
+              <li><img src="assets/experience/cognizant.svg" alt="" loading="lazy"/><span>Cognizant</span></li>
+              <li class="experience-name-only"><span>KnowledgeCapital Learning Solutions</span></li>
+              <li><img src="assets/experience/littlemorelight.png" alt="" loading="lazy"/><span>LittleMoreLight Consulting</span></li>
+            </ul>
+          </div>
           <div class="experience-group experience-past">
-            <h3><span class="experience-index" aria-hidden="true">01</span>Past clients</h3>
+            <h3><span class="experience-index" aria-hidden="true">02</span>Past clients</h3>
             <ul class="experience-grid">
               <li><img src="assets/experience/inovaare.svg" alt="" loading="lazy"/><span>Inovaare Corporation</span></li>
               <li><img src="assets/experience/rakuten.svg" alt="" loading="lazy"/><span>Rakuten</span></li>
@@ -169,17 +181,10 @@
               <li><img src="assets/experience/fime.png" alt="" loading="lazy"/><span>Fime</span></li>
             </ul>
           </div>
-          <div class="experience-group experience-previous">
-            <h3><span class="experience-index" aria-hidden="true">02</span>Previous companies</h3>
-            <ul class="experience-grid">
-              <li><img src="assets/experience/huawei.png" alt="" loading="lazy"/><span>Huawei Technologies</span></li>
-              <li><img src="assets/experience/cae.svg" alt="" loading="lazy"/><span>CAE</span></li>
-              <li><img src="assets/experience/oracle.svg" alt="" loading="lazy"/><span>Oracle India</span></li>
-              <li><img src="assets/experience/cognizant.svg" alt="" loading="lazy"/><span>Cognizant</span></li>
-            </ul>
-          </div>
           <div class="experience-group experience-current">
             <h3><span class="experience-index" aria-hidden="true">03</span>Current clients</h3>
+            <button class="experience-scroll-toggle" type="button" hidden>Pause scrolling</button>
+            <div class="experience-carousel" tabindex="0" role="region" aria-label="Current client logos">
             <ul class="experience-grid">
               <li><img src="assets/experience/finwisdemy.png" alt="" loading="lazy"/><span>Finwisdemy</span></li>
               <li><img src="assets/experience/kramah.webp" alt="" loading="lazy"/><span>Kramah Software</span></li>
@@ -187,9 +192,10 @@
               <li class="experience-name-only"><span>FutureYou</span></li>
               <li><img src="assets/experience/simurise.png" alt="" loading="lazy"/><span>SimuRise</span></li>
               <li><img src="assets/experience/realvalue.png" alt="" loading="lazy"/><span>RealValue Finloans</span></li>
-              <li class="experience-name-only"><span>Acquirely</span></li>
+              <li><img src="assets/experience/acquirely.png" alt="" loading="lazy"/><span>Acquirely</span></li>
               <li><img src="assets/experience/ready2work.png" alt="" loading="lazy"/><span>Ready2Work Malaysia</span></li>
             </ul>
+            </div>
           </div>
         </div>
       </section>
